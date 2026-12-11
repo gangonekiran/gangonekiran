@@ -1,4 +1,4 @@
-### Hi, I'm Kiran Gangone 👋
+### Hi, I'm Kiraan Gangone 👋
 
 Founder & Principal Engineer at **Pushpa Software Solutions**. I've been building web applications for clients since 2012, in finance, e-commerce and enterprise operations.
 
